@@ -7,17 +7,12 @@ Here you will find:
 
 [-] Developer Documentation
 
-
 [-] Gameplay tips
-
 
 [-] Strategies
 
-
 [-] Exploits
 
-
 [-] Changelog
-
 
 [-] etc.
