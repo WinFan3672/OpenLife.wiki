@@ -1,1 +1,1 @@
-[OpenLife Wiki will not be made until more OpenLife releases come out]
+[This Wiki is a work in progress]
