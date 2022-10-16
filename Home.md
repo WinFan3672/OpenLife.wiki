@@ -1,18 +1,13 @@
 Welcome to the OpenLife wiki!
-This will be the future hub of all things OpenLife.
+This is the future hub of all things OpenLife.
 
 
 Here you will find:
 
+- Developer documentation
+- Gameplay Tips
+- Strategies
+- Exploits
+- Changelogs
 
-[-] Developer Documentation
-
-[-] Gameplay tips
-
-[-] Strategies
-
-[-] Exploits
-
-[-] Changelog
-
-[-] etc.
+And so much more.
