@@ -1,13 +1,15 @@
-Welcome to the OpenLife wiki!
-This is the future hub of all things OpenLife.
+#OpenLife Wiki
+OpenLife is a cross-platform, FOSS Python3 game developed by WinFan3672. 
 
+Welcome to the wiki. Here you'll find game guides, exploits, documentation and so much more. In fact, scroll down a bit and you'll find some common pages!
 
-Here you will find:
+#Navigation
+## Guides
+[Infinite Money Glitch [Alpha 12+]](https://github.com/WinFan3672/OpenLife/wiki/Guides#infinite-money-glitch-alpha-12)
 
-- Developer documentation
-- Gameplay Tips
-- Strategies
-- Exploits
-- Changelogs
+[How to Live a Normal Life [Alpha 12+]](https://github.com/WinFan3672/OpenLife/wiki/Guides#ordinary-life-guide-alpha-12)
 
-And so much more.
+## Changelogs
+[Alpha 11](https://github.com/WinFan3672/OpenLife/wiki/Version-History#alpha-11--the-job-update-pt-i)
+
+[Alpha 12](https://github.com/WinFan3672/OpenLife/wiki/Version-History#alpha-12---the-job-update-pt-ii)
