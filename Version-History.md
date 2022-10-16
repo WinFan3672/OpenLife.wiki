@@ -13,4 +13,4 @@ The UI was overhauled, replacing the logo and changing the symbols used in the p
 Fact: If you set alt_ui to 1 instead of 2, you get a hidden theme that was never used. If you set it to 0, you get the old theme.
 
 # Alpha 12
-A12 is an upcoming release of OpenLife. It is set to have more job content, as well as a focus on the teenage stage of life, since it lacks content.
+[Adding proper changelog SOON]
