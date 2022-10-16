@@ -1,0 +1,1 @@
+(C) 2022 WinFan3672, all rights reserved. The contents of this Wiki and its related GitHub page are licensed under the MIT license.
