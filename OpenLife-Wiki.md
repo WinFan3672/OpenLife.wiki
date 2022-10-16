@@ -1,4 +1,4 @@
-# OpenLife Wiki
+# About Wiki
 OpenLife is a cross-platform, FOSS Python3 game developed by WinFan3672. 
 
 Welcome to the wiki. Here you'll find game guides, exploits, documentation and so much more. In fact, scroll down a bit and you'll find some common pages!
