@@ -6,3 +6,16 @@ You will need:
 Get your billion pounds somehow and spend it on lottery tickets, `10,000,000` to be exact. Once you do, you will win a lot more than a billion pounds. In fact, you will easily 25x your investment with decent luck. The reason is because the odds of winning the lottery are `1 in 100,000`, and you bought 10,000,000 tickets. `10000000/100000=100`, so you will win `100` times on average. Since the jackpot is at minimum `£250 million`, it will take 4 wins [with the lowest possible jackpots] to make a return on investment, and once you do, the rest is full-on profit. 
 
 This is how Elon Musk became rich, trust me.
+
+# Ordinary Life Guide [Alpha 12+]
+Start a new random life. Age up to 6 [don't start at 6 since you'll miss your chance to gain smarts].
+
+Once you're 6, spend time with your father once. [Menu 3, then 1, then 1]. Age up to 12.
+
+Once you're 12, join two school clubs [Menu 1, then 1, then 3, then 1, then 1, then 1, then 3, then 1]. Age up to 18.
+
+Once you're 18, apply to Uni. Engineering has the highest salary. You can get a scholarship, so do that.
+
+Once you graduate, Get job #13, or Engineer I.
+
+Every year, work and put money into your savings account. By the time you retire, you'll be a multi-millionaire. Once you've retired, age up until you die of old age.
