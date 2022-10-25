@@ -1,4 +1,4 @@
-#Alpha 1-10
+# Alpha 1-10
 These versions are considered deprecated. They will not get bug fixes and we will not accept any `issues` or `pull requests` related to them.
 ## Save Files
 The save file system used by these old versions [`.oll`] is outdated and cannot be loaded in modern versions. However, a conversion utility will *one day* be released.
