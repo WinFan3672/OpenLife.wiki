@@ -63,3 +63,113 @@ These were minor updates that fixed typos and improved formatting.
 12.1 fixed 2 typos in the game.
 ### 12.2
 12.2 was the first release to use [`Black`](github.com/psf/black) in order to format the code more neatly.
+
+# Alpha 13- The Childbirth Update
+This update added a lot of major features, such as the SGCU [Save Game Conversion Utility] and spouses.
+## Spouses
+You could date someone and marry them. 
+## Improved Death Screen
+For the first time ever, a proper, universal, easy-to-code death screen was added.
+### Format
+The screen was formatted to look like a newspaper article- specifically the front page of the OpenLife Times. A newspaper article would appear, explaining what happened to you.
+### Respawning
+If you were younger than 130 years old, you could respawn. This had no reprecussions and would boot you straight back into the game.
+### Death Types
+- Suicide
+- Old age
+- Heart attack [This went unused until Alpha 14]
+- Cancer [this was unused]
+- Health complications [being rushed to the ER and dying]
+## Teenage Jobs
+There were a few teenage jobs, some of which were not implemented.
+## Minor Changes
+- Custom Currency
+
+This allows you to change the currency symbol of the game by changing a single variable in-game
+- Custom Surnames
+
+Creating a file called `surname.dat` in the `openlife_saves` overrode the surnames list, allowing for more surnames than you actually have.
+- SGCU
+
+The Save Game Conversion Utility allowed Alpha 12 saves to be converted into Alpha 13 saves effortlessly. 
+- Options Menu
+
+This menu allowed you to change the theme and enable auto-deposit. The changes did not persist when you exit to the main menu, but this was fixed in Alpha 14.
+
+# Alpha 14 Identity Update
+This update added a lot of identity-related changes as well as some non-related ones, such as fame.
+
+## Identity
+### Gender
+Each person in the game has a gender. You can select your gender when making a life, and you can date people of either the same or opposite gender.
+### Sexuality
+You can come out of the closet, which may cause your spouse to leave you.
+### Dating Apps
+You can pay £100 and choose an age in order to select someone to date.
+
+## Spouse updates
+- Insults
+
+When you insult your spouse, a randomly selected insult is used.
+-Compliments
+
+When you compliment your spouse, a randomly selected compliment is used.
+- New Stats
+
+Smarts, craziness and looks have been added. Each spouse also has a fortune value, which dictates how much money you get when marrying them.
+##Debug Log
+The debug log was meant to be a tool that allows you to spit out a debug log for bug reporting. However, it was accidentally omitted from the initial release, and was instead included in Alpha 14.1.
+
+## Ribbons
+On the death screen, based on your stats and what you did in your life, certain stats would be given to you. There are 15 ribbons:
+- Rich
+- Debt Slave
+- Cheater
+- Bad Karma King
+- Geriatric
+- Stupid
+- Famous
+- Nerd
+- Wasteful
+- Unlucky
+- Bandit
+- Beautiful
+- Perfectionist
+- Depressed
+- Mediocre
+## Fame
+### How To Earn
+Fame is added every so often in certain jobs. You also get 1% fame for every £10,000,000 you have.
+### Perks
+You can access the Fame Menu, where you can make money while increasing your fame.
+### Witness Protection Program
+If your fame is 100%, you can enter Witness Protection. Your death gets faked and you live a life away from the hustle and bustle of being a superstar.
+
+## Prison
+You can land in prison, where you sit there. In this update, you could not die in prison.
+### Appeal
+You could appeal your sentence, and if the court agreed, it would be accepted.
+### Escape
+You could escape from prison. There was a 1 in 3 chance of it working. If it did not, your sentence was extended.
+
+## Stress
+Stress was given a major overhaul, making it a more complex system that properly accounted for everything.
+### High Blood Pressure
+If you were too stressed out, you would get High Blood Pressure. If you had HBP, you had a chance of dying of a heart attack. The only cure was to have lower stress.
+### Calc_stress()
+A function for calculating stress. It takes into account things like happiness and work hours.
+## Friends
+You could have up to [3] friends and interact with them. You could even date your friend, if their relations were high enough.
+
+## Minor Changes
+A lot of minor changes were also made, which did not have a proper entry on the Changelog.
+### Doctor
+The doctor would diagnose and treat diseases. Since there are 2 diseases, depression and high blood pressure, the doctor is useless.
+### Quick Life
+A menu option in the main menu that instantly creates an 18-year-old with random stats.
+### Challenges
+You could now load challenges that you downloaded. Each challenge would have require you to select a save file and it would give certain rewards based on the conditions it required to be fulfiled.
+### Check For Updates
+The Check for Updates screen was accessible in the Pause Menu, and would check if you were on the latest OpenLife version. If you were not, it would show a URL to download the latest build directly from GitHub.
+### Name Character Limit
+When doing a name change, you could not have a name longer than 16 characters long. This did not apply to creating a new life.
