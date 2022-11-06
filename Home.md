@@ -14,3 +14,7 @@ Below this are a load of links to the Wiki's contents that you may find interest
 [Alpha 11](https://github.com/WinFan3672/OpenLife/wiki/Version-History#alpha-11--the-job-update-pt-i)
 
 [Alpha 12](https://github.com/WinFan3672/OpenLife/wiki/Version-History#alpha-12---the-job-update-pt-ii)
+
+[Alpha 13](https://github.com/WinFan3672/OpenLife/wiki/Version-History#alpha-13--the-childbirth-update)
+
+[Alpha 14](https://github.com/WinFan3672/OpenLife/wiki/Version-History#alpha-14-identity-update)
