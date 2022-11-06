@@ -19,3 +19,11 @@ Once you're 18, apply to Uni. Engineering has the highest salary. You can get a 
 Once you graduate, Get job #13, or Engineer I.
 
 Every year, work and put money into your savings account. By the time you retire, you'll be a multi-millionaire. Once you've retired, age up until you die of old age.
+
+# New Infinite Money Glitch [Alpha 14+]
+- Age Up To 18
+- Find a spouse
+- Marry the spouse
+- Divorce them
+
+When you marry your spouse, you gain a random amount of money depending on the spouse's `fortune` value. When you get divorced, you lose 50% of your wealth, which is less than the amount you gained, making it a net profit. The process can be repeated multiple times. The Lottery Glitch is more effective, but does not give you the `cheater` ribbon.
