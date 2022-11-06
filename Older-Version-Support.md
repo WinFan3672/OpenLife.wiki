@@ -1,15 +1,22 @@
 # Alpha 1-10
 These versions are considered deprecated. They will not get bug fixes and we will not accept any `issues` or `pull requests` related to them.
 ## Save Files
-The save file system used by these old versions [`.oll`] is outdated and cannot be loaded in modern versions. However, a conversion utility will *one day* be released.
+The save file system used by these old versions [`.oll`] is outdated and cannot be loaded in modern versions. 
+### The Problem With `OLL`
 
+The `OLL` file format is a mess. `OLL` [OpenLife Life] was the original system for saving and [potentially] loading lives. It was used from Alpha ? to Alpha 11. There are several versions of `OLL`, each of which have virtually no consitency between releases, since there is no versioning in OLL. As a result, there are multiple versions of `OLL`, each with basically identical-looking files. `OLL2`has a versioning system that clearly dictates what version it is from, allowing for backwards-compatible conversion, version checking, amongst other things. `OLL`, on the other hand, has no such thing and this makes it a mess to convert `OLL` to `OLL2`.
+
+On top of this, only 14 variables were saved in `OLL`, compared to the nearly 90+ saved by Alpha 14. This results in a lot of empty data. As a result, the OLL file system was incredibly poor and I am glad that I replaced it with a similar but revamped `OLL2` system. `OLL2` has everything `OLL` didn't, including support for multiple versions of OpenLife in a way that does not require a new file format. As a result, `OLL2` is extremely easy to build upon and can easily be updated to newer releases. This issue is very low priority, however, so I will not be fixing it.
+
+### Solutions
+Alpha 12.4 contains the OOCU [OLL to OLL2 Conversion Utility], which can convert `OLL` files made in Alpha 11 to Alpha 12 ones. Sadly, `SGCU` [the utility that converts save files into save files for newer releases of OpenLife] does not work with OOCU-converted save files. The output it produces makes the game crash when trying to load. Looking at the error, it cannot convert a string of text into an integer, which suggests that the alignment is wrong. While the utility is great, it is limited because you cannot upgrade the save file, since that would corrupt it permanently.
 
 # Alpha 11
-Alpha 11 is not accepting features, but bug fixes are welcome. It will remain supported for some time.
+Alpha 11 is being deprecated when Alpha 15 is released. When this happens, it will become a legacy version of OpenLife. This version has aged incredibly poorly in the past month, sicne 3 more releases have appeared since, providing a lot more content. This makes this version feel absolutely geriatric. Bug fixes will no longer be accepted and updates will be highly unlikely to be released, unless it is a security patch.
 ## Save files
-The `OLL2` save file used in Alpha 11 has version numbering built in, meaning it will only load in Alpha 11. However, the `OLL2` file format is designed to allow save conversion to newer versions, and the `Save Conversion Utility` will support converting Alpha 11 saves for a while.
+[See Section `Alpha 1-10`]
 ## Deprecation Warning
-Before `Alpha 11` gets deprecated, you will be made aware of it and will have time to be able to convert your saves to the latest version, before it is too late.
+Alpha 11 will be deprecated when Alpha 15 is released.
 
 
 # Alpha 12
