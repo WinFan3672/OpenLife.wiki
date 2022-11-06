@@ -14,7 +14,7 @@ Alpha 12.4 contains the OOCU [OLL to OLL2 Conversion Utility], which can convert
 # Alpha 11
 Alpha 11 is being deprecated when Alpha 15 is released. When this happens, it will become a legacy version of OpenLife. This version has aged incredibly poorly in the past month, sicne 3 more releases have appeared since, providing a lot more content. This makes this version feel absolutely geriatric. Bug fixes will no longer be accepted and updates will be highly unlikely to be released, unless it is a security patch.
 ## Save files
-[See Section `Alpha 1-10`]
+Alpha 11 was the last version to use OLL save files. Alpha 12.4 contains the OOCU [OLL to OLL2 Conversion Utility] which can upgrade save files to Alpha 12. However, the resulting save file cannot be converted to Alpha 13 or higher. That needs to be done manually.
 ## Deprecation Warning
 Alpha 11 will be deprecated when Alpha 15 is released.
 
