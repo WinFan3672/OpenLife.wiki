@@ -26,4 +26,4 @@ Every year, work and put money into your savings account. By the time you retire
 - Marry the spouse
 - Divorce them
 
-When you marry your spouse, you gain a random amount of money depending on the spouse's `fortune` value. When you get divorced, you lose 50% of your wealth, which is less than the amount you gained, making it a net profit. The process can be repeated multiple times. The Lottery Glitch is more effective, but does not give you the `cheater` ribbon.
+When you marry your spouse, you gain a random amount of money depending on the spouse's `fortune` value. When you get divorced, you lose 50% of your wealth, which is less than the amount you gained, making it a net profit. The process can be repeated multiple times. The Lottery Glitch is more effective, but does this does not give you the `cheater` ribbon.
