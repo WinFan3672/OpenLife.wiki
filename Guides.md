@@ -27,3 +27,12 @@ Every year, work and put money into your savings account. By the time you retire
 - Divorce them
 
 When you marry your spouse, you gain a random amount of money depending on the spouse's `fortune` value. When you get divorced, you lose 50% of your wealth, which is less than the amount you gained, making it a net profit. The process can be repeated multiple times. The Lottery Glitch is more effective, but does this does not give you the `cheater` ribbon.
+
+# House Flipper [Alpha 15+]
+
+You first need a few million. That can be accomplished by simply wating around for dead parents. Once you do that, take out a mortgage for a mansion. Pay off as much of your debt as possible. Age up 3 years and sell your home. Pay off the rest of your debt and you have money.
+
+You can do this in an infinite loop:
+- Buy house[s]
+- Wait a few years
+- Sell house[s]
