@@ -1,4 +1,4 @@
-# Alpha 1-10
+# Alpha 1-11
 These versions are considered deprecated. They will not get bug fixes and we will not accept any `issues` or `pull requests` related to them.
 ## Save Files
 The save file system used by these old versions [`.oll`] is outdated and cannot be loaded in modern versions. 
@@ -11,20 +11,13 @@ On top of this, only 14 variables were saved in `OLL`, compared to the nearly 90
 ### Solutions
 Alpha 12.4 contains the OOCU [OLL to OLL2 Conversion Utility], which can convert `OLL` files made in Alpha 11 to Alpha 12 ones. Sadly, `SGCU` [the utility that converts save files into save files for newer releases of OpenLife] does not work with OOCU-converted save files. The output it produces makes the game crash when trying to load. Looking at the error, it cannot convert a string of text into an integer, which suggests that the alignment is wrong. While the utility is great, it is limited because you cannot upgrade the save file, since that would corrupt it permanently.
 
-# Alpha 11
-Alpha 11 is being deprecated when Alpha 15 is released. When this happens, it will become a legacy version of OpenLife. This version has aged incredibly poorly in the past month, sicne 3 more releases have appeared since, providing a lot more content. This makes this version feel absolutely geriatric. Bug fixes will no longer be accepted and updates will be highly unlikely to be released, unless it is a security patch.
-## Save files
-Alpha 11 was the last version to use OLL save files. Alpha 12.4 contains the OOCU [OLL to OLL2 Conversion Utility] which can upgrade save files to Alpha 12. However, the resulting save file cannot be converted to Alpha 13 or higher. That needs to be done manually.
-## Deprecation Warning
-Alpha 11 will be deprecated when Alpha 15 is released.
-
 
 # Alpha 12
 Alpha 12 is not accepting new features but bug reports are welcome. 
 ## Save Files
 `Alpha 12` save files are supported by Alpha 12 and higher. `Alpha 12` save files will be usable in newer releases for a long while yet, since the `Save Game Conversion Utility` will be able to convert them without issues.
 ## Deprecation Warning
-Before `Alpha 12` gets deprecated, you will be made aware of it and will have time to be able to convert your saves to the latest version, before it is too late.
+Due to the presence of the OOCU, Alpha 12 is now under Extended Support. I will continue to keep it supported for much longer than needed, while I work on OOCU.
 ## SGCU
 The `Save Game Conversion Utility`, present in all `OpenLife` versions since `Alpha 11`, can convert `Alpha 12` save files to newer versions. Proper documentation will be provided.
 
@@ -39,10 +32,15 @@ Before `Alpha 13` gets deprecated, you will be made aware of it and will have ti
 The `Save Game Conversion Utility`, present in all `OpenLife` versions since `Alpha 11`, can convert `Alpha 13` save files to newer versions. Proper documentation will be provided.
 
 # Alpha 14
-Alpha 14 is the latest build of OpenLife. Bug fixes are accepted.
+Bug fixes welcome.
 ## Save Files
 `Alpha 13` save files are supported by Alpha 14 and higher. `Alpha 14` save files will be usable in newer releases for a long while yet, since the `Save Game Conversion Utility` will be able to convert them without issues.
 ## Deprecation Warning
 Before `Alpha 14` gets deprecated, you will be made aware of it and will have time to be able to convert your saves to the latest version, before it is too late.
 ## SGCU
 The `Save Game Conversion Utility`, present in all `OpenLife` versions since `Alpha 11`, can convert `Alpha 14` save files to newer versions. Proper documentation will be provided.
+
+# Alpha 15
+Since this is the latest version bug fixes are welcome.
+## Save Files
+Any save file made from Alpha 12+ is supported [although OOCU save files aren't.]. The SGCU [Save Game Conversion Utility] can convert them to newer versions.
