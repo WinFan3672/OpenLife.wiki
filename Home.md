@@ -10,6 +10,8 @@ Below this are a load of links to the Wiki's contents that you may find interest
 
 [How to Live a Normal Life [Alpha 12+]](https://github.com/WinFan3672/OpenLife/wiki/Guides#ordinary-life-guide-alpha-12)
 
+[How to Flip Houses [Alpha 15+]](https://github.com/WinFan3672/OpenLife/wiki/Guides#house-flipper-alpha-15)
+
 ## Changelogs
 [Alpha 11](https://github.com/WinFan3672/OpenLife/wiki/Version-History#alpha-11--the-job-update-pt-i)
 
