@@ -173,3 +173,6 @@ You could now load challenges that you downloaded. Each challenge would have req
 The Check for Updates screen was accessible in the Pause Menu, and would check if you were on the latest OpenLife version. If you were not, it would show a URL to download the latest build directly from GitHub.
 ### Name Character Limit
 When doing a name change, you could not have a name longer than 16 characters long. This did not apply to creating a new life.
+
+# Alpha 16
+Alpha 16 was a minor update to the game that focused on Quality-of-Life changes. It also added a few new ribbons. 
