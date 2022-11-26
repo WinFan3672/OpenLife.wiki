@@ -39,7 +39,7 @@ Bug fixes welcome.
 Before `Alpha 14` gets deprecated, you will be made aware of it and will have time to be able to convert your saves to the latest version, before it is too late.
 ## SGCU
 The `Save Game Conversion Utility`, present in all `OpenLife` versions since `Alpha 12`, can convert `Alpha 14` save files to newer versions. Proper documentation will be provided.
-#Alpha 15
+# Alpha 15
 Bug fixes welcome.
 ## Save Files
 Alpha 15 can open save files from Alpha 12 and higher. Alpha 15 save files can be opened by Alpha 15 and higher.
