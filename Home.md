@@ -1,3 +1,4 @@
+This Wiki is discontinued, the new wiki [a Work-in-Progress] can be found [here](https://openlife.fandom.com/OpenLife_Wiki/).
 # About Wiki
 OpenLife is a cross-platform, FOSS Python3 game developed by WinFan3672. 
 
